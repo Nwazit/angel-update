@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
-  "notes": "Hardened clipboard, token and port watchers, plus the new live port inspector.",
+  "version": "0.3.0",
+  "notes": "New: auto-update notifier (this feature) and tray-click opens the app.",
   "url": "https://github.com/Nwazit/angel/releases"
 }
