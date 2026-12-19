@@ -1,8 +1,8 @@
 {
   "version": "0.3.0",
-  "notes": "New: auto-update notifier (this feature) and tray-click opens the app.",
+  "notes": "Service-mode auto-restart, desktop shortcut, silent install.",
   "url": "https://github.com/Nwazit/angel/releases",
   "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.0.zip",
-  "sha256": "4d215ce85302a8e3dd3abeb48f07cb121cb6b75da586070c3ce9d7af943be08d",
-  "size": 7973177
+  "sha256": "47be43b1cd3a272f45ba4970982d7b6026879a3d39f592418cb3157c88f41f46",
+  "size": 7967960
 }
