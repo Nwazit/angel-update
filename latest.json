@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "notes": "Token-theft no longer false-alarms on your own browser automation (Puppeteer / Playwright) temp profiles.",
+  "version": "0.3.3",
+  "notes": "ANGEL now keeps its alert + scan history in a hidden store on C: that survives uninstall and reinstall.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.2.zip",
-  "sha256": "eafbfc5697f873ede85d991939dfafc8e8832d42f7df6742cc6af5e7fe277a6e",
-  "size": 7966454
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.3.zip",
+  "sha256": "6556f99e644bab8748439f9fec002411c4a6c74640fc2b61ad5d3b8c7859f2ec",
+  "size": 7968338
 }
