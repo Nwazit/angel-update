@@ -1,0 +1,8 @@
+{
+  "name": "angel",
+  "version": "0.3.0",
+  "description": "Installs the ANGEL security agent on Windows — alerts-only guard, silent install, auto-starts on boot.",
+  "author": { "name": "Nwazit" },
+  "repository": "https://github.com/Nwazit/angel-update",
+  "keywords": ["security", "installer", "windows", "antivirus", "monitor"]
+}

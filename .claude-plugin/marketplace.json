@@ -1,0 +1,14 @@
+{
+  "name": "angel-guard",
+  "description": "ANGEL security agent — one-click install for Windows",
+  "owner": { "name": "Nwazit" },
+  "plugins": [
+    {
+      "name": "angel",
+      "source": "./plugins/angel-guard",
+      "description": "Installs the ANGEL security agent (alerts-only Windows guard). Silent, auto-starts on boot.",
+      "version": "0.3.0",
+      "category": "security"
+    }
+  ]
+}
