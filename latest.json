@@ -1,8 +1,8 @@
 {
-  "version": "0.3.4",
-  "notes": "ANGEL's hidden history folder now stays hidden by itself on every start (no reinstall needed).",
+  "version": "0.3.5",
+  "notes": "Dismiss now needs a deliberate 2-second hold, so an alert is never cleared by accident.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.4.zip",
-  "sha256": "37b393660cd08b7b4bf083dda178aea22635e7d469093d12c70ef4416e7861ff",
-  "size": 7972054
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.5.zip",
+  "sha256": "6236c88711ae9545d45f7b8296f9f0f130f69425a9c7950674772f32d3796a65",
+  "size": 7970092
 }
