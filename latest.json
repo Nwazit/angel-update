@@ -1,8 +1,8 @@
 {
-  "version": "0.3.5",
-  "notes": "Dismiss now needs a deliberate 2-second hold, so an alert is never cleared by accident.",
+  "version": "0.3.6",
+  "notes": "Dismiss: one click clears a single alert, hold it 2 seconds to clear them all.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.5.zip",
-  "sha256": "6236c88711ae9545d45f7b8296f9f0f130f69425a9c7950674772f32d3796a65",
-  "size": 7970092
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.6.zip",
+  "sha256": "310df30ed032385ef7e81ef46ee66164ff36feea08c4dc31bb849373611d3dbd",
+  "size": 7972057
 }
