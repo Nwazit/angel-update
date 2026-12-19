@@ -1,8 +1,8 @@
 {
-  "version": "0.3.3",
-  "notes": "ANGEL now keeps its alert + scan history in a hidden store on C: that survives uninstall and reinstall.",
+  "version": "0.3.4",
+  "notes": "ANGEL's hidden history folder now stays hidden by itself on every start (no reinstall needed).",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.3.zip",
-  "sha256": "6556f99e644bab8748439f9fec002411c4a6c74640fc2b61ad5d3b8c7859f2ec",
-  "size": 7968338
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.4.zip",
+  "sha256": "37b393660cd08b7b4bf083dda178aea22635e7d469093d12c70ef4416e7861ff",
+  "size": 7972054
 }
