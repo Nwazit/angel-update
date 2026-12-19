@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "notes": "Bigger ANGEL eye on the pages.",
+  "version": "0.3.2",
+  "notes": "Token-theft no longer false-alarms on your own browser automation (Puppeteer / Playwright) temp profiles.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.1.zip",
-  "sha256": "0dbdbc9102a708457022d5a6d7223cc59b99fe78e88ed9fede1d5bf9a3c1a605",
-  "size": 7967980
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.2.zip",
+  "sha256": "eafbfc5697f873ede85d991939dfafc8e8832d42f7df6742cc6af5e7fe277a6e",
+  "size": 7966454
 }
