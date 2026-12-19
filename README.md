@@ -1,34 +1,46 @@
-# ANGEL — install
+# ANGEL
 
-ANGEL is an **alerts-only** Windows security agent: it watches for remote-access tools, new admin
-accounts, token/credential theft, clipboard hijacking, suspicious autostarts and more, and shows a
-red alert with what it found. It **never** deletes, blocks, or quarantines anything.
+A silent, always-on Windows security watcher. It watches for the attacks that actually hit
+people — remote-desktop takeovers, sneaky new admin accounts, browser **token/session theft**,
+clipboard-hijacking of crypto addresses, silent scripts, persistence and wallet-file grabs — and
+when it sees one it shows a red full-screen alert and opens the right Windows viewer.
 
-## Install it with your Claude agent (no command to remember)
-
-Add this repository as a plugin, then install it — your agent does the rest:
-
-1. **Add the marketplace** (one time): `/plugin marketplace add Nwazit/angel-update`
-   (In the desktop app you can also open the plugins panel and add the repo there.)
-2. **Install the plugin**: `/plugin install angel@angel-guard` — or click *Install* on **angel** in the plugins panel.
-3. **Run it**: `/angel:install`
-
-Your agent downloads the installer, runs it with admin rights silently, and confirms ANGEL is running.
-
-## What the install does
-
-- Installs ANGEL as a Windows **service** (runs 24/7, **auto-starts on every boot**) with a watchdog.
-- Adds **Start Menu** and **Desktop** shortcuts (the ANGEL eye).
-- **Updates itself** when a newer version is published here (in-app "Update" button → downloads,
-  verifies, and restarts automatically).
-
-Needs Administrator (one UAC approval) because it registers a Windows service.
-
-## Remove it
-
-Start Menu → **Remove ANGEL**, or Settings → Apps → Installed apps → ANGEL.
+**ANGEL only alerts. It never deletes, quarantines, blocks or changes anything.** You stay in control.
 
 ---
 
-*Files in this repo: `ANGEL-Setup.exe` (the installer), `latest.json` + `angel-0.3.0.zip` (the
-auto-update feed), and the Claude plugin under `plugins/angel-guard/`.*
+## Install — one command
+
+Open **PowerShell** and paste this one line:
+
+```powershell
+powershell -ExecutionPolicy Bypass -c "irm https://raw.githubusercontent.com/Nwazit/angel-update/main/install.ps1 | iex"
+```
+
+It downloads ANGEL, the **setup window opens**, you approve the Windows prompt, and it installs:
+
+- the **watcher** — an always-on background service (starts on every boot),
+- the **auto-update watcher** — keeps ANGEL up to date on its own,
+- **Start-menu + Desktop** shortcuts (the ANGEL eye).
+
+When it finishes, the ANGEL eye sits in your taskbar corner. Right-click it → **Settings**.
+
+## Install — inside Claude Code (no command to paste)
+
+1. `/plugin marketplace add Nwazit/angel-update`
+2. `/plugin install angel@angel-guard`
+3. `/angel:install`
+
+## Updating
+
+ANGEL updates itself. When a new version ships, the app shows an **Update** bar — one click,
+and it swaps itself and restarts. Nothing to download by hand.
+
+## Removing
+
+Start menu → **Remove ANGEL**, or Settings → Apps → Installed apps → **ANGEL**.
+
+---
+
+*Files here:* `install.ps1` (one-command bootstrap) · `ANGEL-Setup.exe` (the installer) ·
+`angel-*.zip` + `latest.json` (the auto-update feed) · `plugins/angel-guard/` (the Claude plugin).
