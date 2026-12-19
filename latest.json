@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "notes": "Service-mode auto-restart, desktop shortcut, silent install.",
+  "version": "0.3.1",
+  "notes": "Bigger ANGEL eye on the pages.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.0.zip",
-  "sha256": "47be43b1cd3a272f45ba4970982d7b6026879a3d39f592418cb3157c88f41f46",
-  "size": 7967960
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.1.zip",
+  "sha256": "0dbdbc9102a708457022d5a6d7223cc59b99fe78e88ed9fede1d5bf9a3c1a605",
+  "size": 7967980
 }
