@@ -1,8 +1,8 @@
 {
-  "version": "0.3.7",
-  "notes": "Catches token theft through a browser's DevTools debug port (how modern stealers beat cookie encryption). The silent-scripts page now shows the app behind each PowerShell / Python session - its icon, why it ran and the command. New alert-sound and pop-up-minimize toggles. Small fixes.",
+  "version": "0.3.8",
+  "notes": "Silent-scripts page no longer jumps while you read: the live list holds still when a row is open or the page is scrolled, and catches up when you are back at the top. Builds on 0.3.7 (browser debug-port / CDP token-theft watch, the app behind each PowerShell / Python session shown with its icon, sound and minimize toggles).",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.7.zip",
-  "sha256": "bfc7ae28bfce47c31ad7094e4bce63a5a887914c7e72c6b35f2b930adf0a50c0",
-  "size": 7947740
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.8.zip",
+  "sha256": "b001dbb467efa7b6ddb2f763c935599ef1d58163c72559d5d8600fe0a886099b",
+  "size": 7956884
 }
