@@ -1,8 +1,8 @@
 {
-  "version": "0.3.6",
-  "notes": "Dismiss: one click clears a single alert, hold it 2 seconds to clear them all.",
+  "version": "0.3.7",
+  "notes": "Catches token theft through a browser's DevTools debug port (how modern stealers beat cookie encryption). The silent-scripts page now shows the app behind each PowerShell / Python session - its icon, why it ran and the command. New alert-sound and pop-up-minimize toggles. Small fixes.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.6.zip",
-  "sha256": "310df30ed032385ef7e81ef46ee66164ff36feea08c4dc31bb849373611d3dbd",
-  "size": 7972057
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.7.zip",
+  "sha256": "bfc7ae28bfce47c31ad7094e4bce63a5a887914c7e72c6b35f2b930adf0a50c0",
+  "size": 7947740
 }
