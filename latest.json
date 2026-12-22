@@ -1,8 +1,8 @@
 {
-  "version": "0.3.9",
-  "notes": "Copy the whole analysis of an alert, not only its path: [ COPY ALL ] on the pop-up and \"Copy full analysis\" on the alert's page in the app. You get the full command, the decoded text, the event tree (who started who), what the program started, its connections and the file facts. The alert's page shows all of it too.",
+  "version": "0.3.10",
+  "notes": "Far fewer false TOKEN THEFT alerts: when an app starts a genuine browser on its own empty Temp folder, ANGEL no longer mistakes that browser's new files for stolen copies. A copied profile, a loose copy, a fake browser and any program reading your real browser still alert.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.9.zip",
-  "sha256": "9460b408e657702afd8d1973546f2fb96939d2922f07a38fc3fba71887d8be86",
-  "size": 7980715
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.10.zip",
+  "sha256": "655409944aacade9685a6be4815024502ca3571fe002180291add904ed006ba3",
+  "size": 8000782
 }
