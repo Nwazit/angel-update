@@ -1,8 +1,8 @@
 {
-  "version": "0.3.8",
-  "notes": "Silent-scripts page no longer jumps while you read: the live list holds still when a row is open or the page is scrolled, and catches up when you are back at the top. Builds on 0.3.7 (browser debug-port / CDP token-theft watch, the app behind each PowerShell / Python session shown with its icon, sound and minimize toggles).",
+  "version": "0.3.9",
+  "notes": "Copy the whole analysis of an alert, not only its path: [ COPY ALL ] on the pop-up and \"Copy full analysis\" on the alert's page in the app. You get the full command, the decoded text, the event tree (who started who), what the program started, its connections and the file facts. The alert's page shows all of it too.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.8.zip",
-  "sha256": "b001dbb467efa7b6ddb2f763c935599ef1d58163c72559d5d8600fe0a886099b",
-  "size": 7956884
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.9.zip",
+  "sha256": "9460b408e657702afd8d1973546f2fb96939d2922f07a38fc3fba71887d8be86",
+  "size": 7980715
 }
