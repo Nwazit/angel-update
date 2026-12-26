@@ -1,8 +1,8 @@
 {
-  "version": "0.3.10",
-  "notes": "Far fewer false TOKEN THEFT alerts: when an app starts a genuine browser on its own empty Temp folder, ANGEL no longer mistakes that browser's new files for stolen copies. A copied profile, a loose copy, a fake browser and any program reading your real browser still alert.",
+  "version": "0.3.11",
+  "notes": "No password needed: ANGEL no longer shows a password screen while its guard is still starting, and Remove ANGEL works without one. Running the setup again now repairs or updates an ANGEL that is already installed, and keeps its history.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.10.zip",
-  "sha256": "655409944aacade9685a6be4815024502ca3571fe002180291add904ed006ba3",
-  "size": 8000782
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.11.zip",
+  "sha256": "a23d06ca6ab586dd1a338d26b45203887beab54ba8dce694ef5056477a64e5ad",
+  "size": 8010279
 }
