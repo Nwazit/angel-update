@@ -1,8 +1,8 @@
 {
-  "version": "0.3.11",
-  "notes": "No password needed: ANGEL no longer shows a password screen while its guard is still starting, and Remove ANGEL works without one. Running the setup again now repairs or updates an ANGEL that is already installed, and keeps its history.",
+  "version": "0.3.12",
+  "notes": "Fixed: on a normal PC the app said \"Protection: Not answering\" although the guard was running. The app now reaches its guard without administrator rights. The setup also checks that the guard really answers before it says it is running.",
   "url": "https://github.com/Nwazit/angel/releases",
-  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.11.zip",
-  "sha256": "a23d06ca6ab586dd1a338d26b45203887beab54ba8dce694ef5056477a64e5ad",
-  "size": 8010279
+  "download": "https://raw.githubusercontent.com/Nwazit/angel-update/main/angel-0.3.12.zip",
+  "sha256": "1c0def9d0131050cff8b5146fbe1206ee6c9242d2c6942d0f713aafbfa7d9e3c",
+  "size": 8012392
 }
